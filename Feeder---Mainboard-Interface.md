@@ -1,5 +1,3 @@
-# Feeder - Mainboard Interface
-
 Protocol version: 0x01 (Prerelease)
 
 
