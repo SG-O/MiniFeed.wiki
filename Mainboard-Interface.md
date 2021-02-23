@@ -173,7 +173,7 @@ If an error occurred during the execution of a request the motherboard must repl
 ```
 
 
-Application specific error codes are defined in the [Feeder Mainboard Interface Specification](https://github.com/SG-O/MiniFeed/wiki/Feeder---Mainboard-Interface).
+Application specific error codes are defined in the [Status and Error Codes Specification](https://github.com/SG-O/MiniFeed/wiki/Status-and-Error-Codes).
 
 
 ```
