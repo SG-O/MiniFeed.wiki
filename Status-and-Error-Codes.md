@@ -23,7 +23,8 @@
 8: User caused
 9: CRC error
 10: Not executed, Busy
-11-31: Reserved. Do not use
+11: Parser error
+12-31: Reserved. Do not use
 ```
 
 ### Feeder specific
